@@ -1,0 +1,6 @@
+ID,Tipo,Validacion_Global,Nombre y Apellido,Edad,Mail,Legajo,Pregunta 1,Pregunta 2,Pregunta 3,Comentarios
+01,A,OK,OK,OK,OK,OK,OK,OK,OK,OK
+02,A,MAL,MAL,MAL,MAL,MAL,"MAL (Vacío/Sin Marca de 1 CC. CC_Si:0, CC_No:0)","MAL (Doble Marca Válida. CC_Si:1, CC_No:1)","MAL (Doble Marca Excesiva. CC_Si:0, CC_No:2)",MAL
+03,A,OK,OK,OK,OK,OK,OK,OK,OK,OK
+04,B,MAL,MAL,OK,OK,MAL,OK,"MAL (Doble Marca Excesiva. CC_Si:2, CC_No:0)","MAL (Doble Marca Excesiva. CC_Si:3, CC_No:0)",MAL
+05,B,MAL,OK,MAL,OK,OK,"MAL (Doble Marca Excesiva. CC_Si:2, CC_No:1)","MAL (Doble Marca Excesiva. CC_Si:0, CC_No:2)","MAL (Doble Marca Excesiva. CC_Si:2, CC_No:1)",OK
